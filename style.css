@@ -179,6 +179,34 @@ h1{
             background-color: yellowgreen;
 }
 
+.task-status-green{
+    color: green;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    font-size: 10px;
+    line-height: 15px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.task-status-red{
+    color:red;
+    border: 1px solid red;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    font-size: 10px;
+    line-height: 15px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+
+
 
     
 
